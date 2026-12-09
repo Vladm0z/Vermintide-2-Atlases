@@ -1,0 +1,208 @@
+[
+  {
+    "stem": "gui_achievement_icons_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\achievement_icons\\gui_achievement_icons_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_belakor_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\belakor\\gui_belakor_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_carousel_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\carousel\\gui_carousel_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_chat_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\chat\\gui_chat_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_country_flags_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\country_flags\\gui_country_flags_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_frames_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\frames\\gui_frames_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_hud_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\hud\\gui_hud_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_icons_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\icons\\gui_icons_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_items_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\items\\gui_items_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_level_images_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\level_images\\gui_level_images_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_loading_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\loading\\gui_loading_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_loading_bg_bridge_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_cemetery_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_city_wall_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_courtyard_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_docks_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_end_boss_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_farm_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_forest_ambush_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_inn_level_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_magnus_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_merchant_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_sewers_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_tunnels_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_loading_bg_wizard_atlas",
+    "images": []
+  },
+  {
+    "stem": "gui_lock_test_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\lock_test\\gui_lock_test_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_menu_buttons_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\menu_buttons\\gui_menu_buttons_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_menu_cinematics_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\menu_cinematics\\gui_menu_cinematics_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_menus_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\menus\\gui_menus_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_mission_selection_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\mission_selection\\gui_mission_selection_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_popup_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\popup\\gui_popup_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_pose_items_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\pose_items\\gui_pose_items_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_settings_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\settings\\gui_settings_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_splash_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\splash\\gui_splash_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_start_screen_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\start_screen\\gui_start_screen_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_startup_settings_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\startup_settings\\gui_startup_settings_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_store_menu_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\store_menu\\gui_store_menu_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_versus_rewards_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\versus_rewards\\gui_versus_rewards_atlas.png"
+    ]
+  },
+  {
+    "stem": "gui_voice_chat_atlas",
+    "images": [
+      "D:\\SteamLibrary\\steamapps\\common\\Vermintide 2 Modding Tools Content\\content\\gui\\1080p\\voice_chat\\gui_voice_chat_atlas.png"
+    ]
+  }
+]
